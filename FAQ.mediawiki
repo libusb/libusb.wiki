@@ -20,7 +20,7 @@ libusbK projects includes libusbK.sys (Windows KMDF kernel driver) and libusbK.d
 
 [https://sourceforge.net/projects/openusb/ openusb] is a project similar to libusb (started as a fork of the libusb-1.0 API) but it is mostly dead other than on Solaris.
 
-libusb Windows backend can support device using libusbK.sys through libusbK.dll provided by libusbK project. If libusbK.dll is present, it will use libusbK.dll as the intermediate library to support device using WinUSB driver, and not directly using WinUSB API. If libusbK.dll is not present, then it will directly talk to device using WinUSB (winusb.sys) using WinUSB API (winusb.dll). 
+libusb Windows backend can support device using libusbK.sys through libusbK.dll provided by libusbK project. If libusbK.dll is present, it will use libusbK.dll as the intermediate library to support device using WinUSB driver, and not directly using WinUSB API. If libusbK.dll is not present, then it will directly talk to device using WinUSB driver (winusb.sys) through WinUSB API (winusb.dll). 
 
 libusb Windows also supports device using generic HID driver or usbdk driver.
 
