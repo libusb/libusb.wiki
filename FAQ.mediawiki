@@ -16,37 +16,39 @@ Take note [https://sourceforge.net/p/libusb-win32/wiki/Home/ libusb-win32] and [
 
 libusb-win32 project includes libusb0.sys (Windows WDM kernel driver in device driver mode or filter driver mode) and libusb0.dll (libusb-win32 API, library). libusb-win32 API is a superset of the libusb-0.1 API supported by libusb-compat. libusb0.dll supports device using libusb0.sys and libusbK.sys.
 
-libusbK projects includes libusbk.sys (Windows KMDF kernel driver) and libusbK.dll (libusbK API, library). libusbK API is Windows only and libusbk.dll supports device using libusbK.sys, libusb0.sys and WinUSB.
+libusbK projects includes libusbK.sys (Windows KMDF kernel driver) and libusbK.dll (libusbK API, library). libusbK API is Windows only and libusbk.dll supports device using libusbK.sys, libusb0.sys and WinUSB.
 
 [https://sourceforge.net/projects/openusb/ openusb] is a project similar to libusb (started as a fork) but it is mostly dead other than on Solaris.
 
-libusb Windows backend can support device using libusbK.sys (and libusb0.sys driver -- not recommended due to issues) through libusbk.dll provided by libusbK project. If libusbk.dll is present, it will use libusbK.dll as the intermediate library to support device using WinUSB driver. If libusbK.dll is not present, then it will directly talk to device using WinUSB using WinUSB API. libusb Windows also supports device using generic HID driver or usbdk driver.
+libusb Windows backend can support device using libusbK.sys through libusbK.dll provided by libusbK project. If libusbK.dll is present, it will use libusbK.dll as the intermediate library to support device using WinUSB driver, and not directly using WinUSB API. If libusbK.dll is not present, then it will directly talk to device using WinUSB using WinUSB API. 
+
+libusb Windows also supports device using generic HID driver or usbdk driver.
 
 In summary, there is no Windows kernel driver involved in the libusb project. It is purely a user space library. It supports multiple kernel drivers.
 
-1) WinUSB.sys kernel driver from Microsoft, through WinUSB.dll from Microsoft (if libusbk.dll is not present), or through libusbk.dll from libusbk project
+1) WinUSB.sys kernel driver from Microsoft, through WinUSB.dll from Microsoft (if libusbK.dll is not present), or through libusbK.dll from libusbK project if libusbK.dll is present.
 
 * libusb-1.0.dll --> WinUSB.dll --> WinUSB.sys (if libusbk.dll is not present)
 
-* libusb-1.0.dll --> libusbk.dll --> WinUSB.dll --> WinUSB.sys
+* libusb-1.0.dll --> libusbK.dll --> WinUSB.dll --> WinUSB.sys
 
-2) libusbk.sys kernel from libusbk project, through libusbk.dll from libusbk project
+2) libusbK.sys kernel from libusbk project, through libusbK.dll
 
-* libusb-1.0.dll --> libusbk.dll --> libusbk.sys
+* libusb-1.0.dll --> libusbK.dll --> libusbk.sys
 
-3) libusb0.sys kernel from libusb-win32 project, through libusbk.dll from libusbk project
+3) libusb0.sys kernel from libusb-win32 project, through libusbK.dll from libusbk project
 
-* libusb-1.0.dll --> libusbk.dll --> libusb0.sys
+* libusb-1.0.dll --> libusbK.dll --> libusb0.sys
 
 4) Windows HID driver
 
 5) usbdk driver from usbdk project
 
-In terms of support, WinUSB is first class supported driver for libusb project, followed by libusbk.sys, then usbdk/HID/libusb0.sys which may have more issues.
+In terms of support, WinUSB is first class supported driver for libusb project, followed by libusbk.sys, then libusb0.sys. usbdk/HID/libusb0.sys are also supported but they may have more issues compared to the other three. For HID devices, HIDAPI is preferred solution compared to libusb.
 
 == What about usbdk? ==
 
-[https://github.com/daynix/UsbDk usbdk] is another open-source generic USB driver. usbdk is a new backend added in libusb-1.0.21 release. The major benefit is that you can keep the existing driver. It supports isochronous transfer as well.
+[https://github.com/daynix/UsbDk usbdk] is another open-source generic USB driver. usbdk is a new backend added in libusb-1.0.21 release. The major benefit is that you can keep the existing driver. It supports isochronous transfer as well. The support is less mature than the WinUSB/libusbk.sys/libusb0.sys.
 
 == Licensing ==
 
