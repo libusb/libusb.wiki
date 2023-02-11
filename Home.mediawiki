@@ -66,11 +66,12 @@ You are also encouraged to check the [https://github.com/libusb/libusb/wiki/_pag
 
 More information on the Windows implementation can be obtained from the '''[[Windows|Windows Backend]]''' page.
 
+
 Note: <B>FreeBSD</B> 8 and above include a FreeBSD-specific reimplementation of the libusb API, so your applications will probably work there too. The source code for this library can be found [http://svn.freebsd.org/viewvc/base/head/lib/libusb/ here].
 
-IBM has a partial port of libusb for AIX as well. Please refer to the IBM website [https://www.ibm.com/developerworks/aix/library/au-aix-libusb/index.html here].
+IBM has a partial port of libusb for <B>AIX</B> as well. Please refer to the IBM website [https://www.ibm.com/developerworks/aix/library/au-aix-libusb/index.html here].
 
-There is a port for OS/2 [https://github.com/bitwiseworks/libusb1-os2 here].
+There is a port for <B>OS/2</B> [https://github.com/bitwiseworks/libusb1-os2 here].
 
 If you are interested in porting to other platforms, the [https://github.com/libusb/libusb/blob/master/PORTING PORTING] file tells you where to start. We are more than happy to help out here, please write to the mailing list with your questions and feedback.
 
