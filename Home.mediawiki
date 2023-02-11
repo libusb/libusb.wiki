@@ -124,7 +124,6 @@ Once all feedback has been addressed and it is a change we want to include, we'l
 * [http://qdot.github.com/libnifalcon libnifalcon] - A driver for the Novint Falcon Haptic Device
 * [https://github.com/retostockli/xpcockpit XPIOCARDS] - A flight simulator interface
 * [http://labjack.com/support/linux-and-mac-os-x-drivers Exodriver] - Open Source drivers for Labjack data acquisition devices
-* [http://code.google.com/p/madwimax/ madWiMAX] - A Linux driver for mobile WiMAX devices
 * [https://github.com/Yubico/yubikey-personalization Yubikey Personalization] - Library and command line tool used to personalize YubiKeys.
 * [https://github.com/EttusResearch/uhd USRP Hardware Driver (UHD)] - A cross-platform driver for USRP Software Defined Radios
 * [https://github.com/ktossell/libuvc libuvc] - Library for webcams and other USB Video Class devices
