@@ -122,7 +122,7 @@ Once all feedback has been addressed and it is a change we want to include, we'l
 * [https://github.com/dwery/coldsync coldsync] - Palm OS synchronization utility
 * [http://www.xdimax.com/sub20/sub20.html#DLD SUB-20] - Software for the Dimax SUB-20 Multi Interface USB Adapter
 * [http://qdot.github.com/libnifalcon libnifalcon] - A driver for the Novint Falcon Haptic Device
-* [http://xpiocards.sourceforge.net/ XPIOCARDS] - A flight simulator interface
+* [https://github.com/retostockli/xpcockpit XPIOCARDS] - A flight simulator interface
 * [http://labjack.com/support/linux-and-mac-os-x-drivers Exodriver] - Open Source drivers for Labjack data acquisition devices
 * [http://code.google.com/p/madwimax/ madWiMAX] - A Linux driver for mobile WiMAX devices
 * [https://github.com/Yubico/yubikey-personalization Yubikey Personalization] - Library and command line tool used to personalize YubiKeys.
