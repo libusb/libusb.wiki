@@ -52,6 +52,8 @@ You are also encouraged to check the [https://github.com/libusb/libusb/wiki/_pag
 ** Microsoft Visual C++ (Visual Studio).
 ** [http://www.microsoft.com/downloads/details.aspx?displaylang=en&FamilyID=36a2630f-5d56-43b5-b996-7633f2ec14ff Windows DDK build environment (dropped in 1.0.24)]
 ** Device driver support: WinUSB, HID, libusb-win32 (libusb0.sys, not recommended), libusbK, usbdk.
+** More information on the Windows implementation can be obtained from the '''[[Windows|Windows Backend]]''' page.
+
 * OpenBSD and NetBSD &#91;'''status''': EXPERIMENTAL&#93;
 ** Only device with <code>ugen</code> driver are supported
 
@@ -63,9 +65,6 @@ You are also encouraged to check the [https://github.com/libusb/libusb/wiki/_pag
 
 * WebAssembly + [https://en.wikipedia.org/wiki/WebUSB WebUSB] support &#91;'''status''': EXPERIMENTAL&#93;
 ** Note: WebAssembly support requires custom toolchain (Emscripten) and linker flags to be used for building your application and has some limitations compared to other platforms. For more details, see [https://web.dev/porting-libusb-to-webusb/#using-the-port the accompanying blog post].
-
-More information on the Windows implementation can be obtained from the '''[[Windows|Windows Backend]]''' page.
-
 
 Note: <B>FreeBSD</B> 8 and above include a FreeBSD-specific reimplementation of the libusb API, so your applications will probably work there too. The source code for this library can be found [http://svn.freebsd.org/viewvc/base/head/lib/libusb/ here].
 
