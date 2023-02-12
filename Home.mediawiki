@@ -110,22 +110,12 @@ Once all feedback has been addressed and it is a change we want to include, we'l
 * [http://www.sane-project.org/ SANE] - Scanner Access Now Easy
 * [https://github.com/gregkh/usbutils usbutils] - USB utilities for Linux
 * [http://sigrok.org sigrok] - A signal analysis software suite for a very large range of devices
-* [https://github.com/airspy/airspyone_host airspy host] AirSpy's usemode driver and associated tools
 * [http://openkinect.org/ OpenKinect] - Library and appplications for the Microsoft Xbox Kinect device
 * [https://github.com/OpenNI/OpenNI OpenNI] - An Open Source SDK for 3D sensing 
 * [https://github.com/bluekitchen/btstack BTstack] - A Portable User-Space Bluetooth Stack
-* [http://usbpicprog.org/ UsbPicProg] - An Open Source PIC programmer
 * [http://www.freedesktop.org/wiki/Software/fprint/ fprint] - A fingerprint scanning application and library
 * [https://sourceforge.net/projects/libdc1394/ IIDC Camera Control Library libdc1394] - Capture and control API for IIDC compliant cameras
-* [http://git.tuxfamily.org/microdiausp/microdiauserspace.git Microdia] - A Microdial webcam capture application
 * [https://github.com/libimobiledevice/libusbmuxd libusbmuxd] - A client library to handle usbmux protocol connections with iOS devices
-* [https://github.com/dwery/coldsync coldsync] - Palm OS synchronization utility
-* [http://www.xdimax.com/sub20/sub20.html#DLD SUB-20] - Software for the Dimax SUB-20 Multi Interface USB Adapter
-* [https://github.com/libnifalcon/libnifalcon libnifalcon] - A driver for the Novint Falcon Haptic Device
-* [https://github.com/retostockli/xpcockpit XPIOCARDS] - A flight simulator interface
-* [http://labjack.com/support/linux-and-mac-os-x-drivers Exodriver] - Open Source drivers for Labjack data acquisition devices
-* [https://github.com/Yubico/yubikey-personalization Yubikey Personalization] - Library and command line tool used to personalize YubiKeys.
-* [https://github.com/EttusResearch/uhd USRP Hardware Driver (UHD)] - A cross-platform driver for USRP Software Defined Radios
 * [https://github.com/ktossell/libuvc libuvc] - Library for webcams and other USB Video Class devices
 * [http://dfu-util.sourceforge.net/ dfu-util] - Device Firmware Upgrade Utilities
 * [https://dolphin-emu.org/ Dolphin Emulator] - Emulator for Nintendo video game consoles: GameCube and Wii
