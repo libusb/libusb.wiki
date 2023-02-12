@@ -121,7 +121,7 @@ Once all feedback has been addressed and it is a change we want to include, we'l
 * [https://github.com/libimobiledevice/libusbmuxd libusbmuxd] - A client library to handle usbmux protocol connections with iOS devices
 * [https://github.com/dwery/coldsync coldsync] - Palm OS synchronization utility
 * [http://www.xdimax.com/sub20/sub20.html#DLD SUB-20] - Software for the Dimax SUB-20 Multi Interface USB Adapter
-* [http://qdot.github.com/libnifalcon libnifalcon] - A driver for the Novint Falcon Haptic Device
+* [https://github.com/libnifalcon/libnifalcon libnifalcon] - A driver for the Novint Falcon Haptic Device
 * [https://github.com/retostockli/xpcockpit XPIOCARDS] - A flight simulator interface
 * [http://labjack.com/support/linux-and-mac-os-x-drivers Exodriver] - Open Source drivers for Labjack data acquisition devices
 * [https://github.com/Yubico/yubikey-personalization Yubikey Personalization] - Library and command line tool used to personalize YubiKeys.
@@ -140,19 +140,18 @@ Once all feedback has been addressed and it is a change we want to include, we'l
 * [https://github.com/zarthcode/Libusbpp Libusbpp] &mdash; libusb for '''C++'''
 * [https://github.com/pyusb/pyusb PyUSB] &mdash; libusb for '''Python'''
 * [http://github.com/vpelletier/python-libusb1 python-libusb1] &mdash; Another '''Python''' ctype-based wrapper
-* [http://sourceforge.net/p/bitpim/code/HEAD/tree/trunk/bitpim/src/native/usb/ BitPim/USB] &mdash; A partial '''Python''' wrapper using swig
+* [https://github.com/dcuddeback/libusb-sys libusb-sys], [https://github.com/dcuddeback/libusb-rs libusb-rs] and [https://github.com/a1ien/rusb rusb] &mdash; libusb for '''Rust'''
 * [http://github.com/larskanis/libusb libusb for '''Ruby''']
 * '''Haskell''' [http://hackage.haskell.org/cgi-bin/hackage-scripts/package/bindings-libusb low level] and [http://hackage.haskell.org/cgi-bin/hackage-scripts/package/usb-0.1 high level] bindings
 * [https://github.com/google/gousb.git gousb] &mdash; libusb for '''Go'''
 * [https://github.com/stetre/moonusb moonusb] &mdash; libusb for '''Lua'''
 * [https://github.com/tessel/node-usb node-usb] &mdash; libusb for '''node.js'''
+* [https://metacpan.org/pod/USB::LibUSB USB::LibUSB] &mdash; libusb for '''perl'''
+* [https://github.com/oasynnoum/phpmake_usb php-usb] &mdash; libusb for '''php'''
+* [https://github.com/brbx/libusb-d libusb-d] &mdash; libusb binding for '''D'''
 * [https://forge.ocamlcore.org/projects/ocaml-usb/ ocaml-usb] &mdash; libusb for '''OCaml'''
 * [https://github.com/littledan/Factor/tree/master/extra/libusb '''Factor''' libusb bindings]
 * [https://github.com/nimious/io-usb io-usb] &mdash; libusb for '''Nim'''
-* [https://metacpan.org/pod/USB::LibUSB USB::LibUSB] &mdash; libusb for '''perl'''
-* [https://github.com/dcuddeback/libusb-sys libusb-sys], [https://github.com/dcuddeback/libusb-rs libusb-rs] and [https://github.com/a1ien/rusb rusb] &mdash; libusb for '''Rust'''
-* [https://github.com/oasynnoum/phpmake_usb php-usb] &mdash; libusb for '''php'''
-* [https://github.com/brbx/libusb-d libusb-d] &mdash; libusb binding for '''D'''
 * [https://github.com/tonyrog/libusb Erlang libusb] &mdash; libusb binding for '''Erlang'''
 * [https://github.com/eiffel-wrap-c/wrap_libusb Eiffel libusb] &mdash; libusb binding for '''Eiffel'''
 = Other Resources =
