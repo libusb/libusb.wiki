@@ -276,10 +276,11 @@ However, VMs, especially VirtualBox, may have not very good implementation of th
 Please read libusb-1.0 API documentation here.
 https://libusb.sourceforge.io/api-1.0/libusb_io.html
 
-Please take note that ALL transfers MUST be freed before libusb_exit() is called.
-Please take note that ALL libusb objects MUST be released before libusb_exit is called.
+<B>Please take note that ALL transfers MUST be freed before libusb_exit() is called.</B>
 
-Please also take note that there is no way to cancel Synchronous transfer after the request has been submitted.
+<B>Please take note that ALL libusb objects MUST be released before libusb_exit() is called.</B>
+
+<B>Please also take note that there is no way to cancel Synchronous transfer after the request has been submitted.</B>
 
 === What are the extra considerations to be applied to applications which interact with libusb from multiple threads? ===
 
