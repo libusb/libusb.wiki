@@ -269,6 +269,24 @@ It is also mentioned in [https://github.com/libusb/libusb/issues/717 Issue #717]
 Yes.</br>
 However, VMs, especially VirtualBox, may have not very good implementation of the USB stack. If you encounter issues with libusb on VMs, run it under non-VMs first to see if that works or not. It it works under non-VMs but not under VMs, you may have to get help from the VM vendor or community. 
 
+== Notes to develop application using libusb ==
+
+=== What are the differences between Synchronous and asynchronous device I/O? ===
+
+Please read libusb-1.0 API documentation here.
+https://libusb.sourceforge.io/api-1.0/libusb_io.html
+
+Please take note that there is no way to cancel Synchronous transfer after the request has been submitted.
+
+=== What are the extra considerations to be applied to applications which interact with libusb from multiple threads? ===
+
+Please read libusb-1.0 API documentation here.
+https://libusb.sourceforge.io/api-1.0/libusb_mtasync.html
+
+=== What are the caveats of using libusb-1.0 API? ===
+
+Please read libusb-1.0 API documentation here.
+https://libusb.sourceforge.io/api-1.0/libusb_caveats.html
 
 === Known quirks/differences between libusb-compat-0.1 and legacy libusb-0.1 ===
 
