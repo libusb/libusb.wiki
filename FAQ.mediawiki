@@ -289,7 +289,7 @@ https://libusb.sourceforge.io/api-1.0/libusb_caveats.html (first section)
 
 https://libusb.sourceforge.io/api-1.0/libusb_mtasync.html
 
-<B>Please take note all device discovery should be running in the same thread.</B>
+<B>It is recommended that all device discovery should be running in the same thread. If the device discovery runs in several threads, the application should make sure that only one is running at a time through some synchronization mechanism. </B>
 
 === What are the caveats of using libusb-1.0 API? ===
 
