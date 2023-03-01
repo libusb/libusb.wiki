@@ -285,7 +285,10 @@ https://libusb.sourceforge.io/api-1.0/libusb_io.html
 === What are the extra considerations to be applied to applications which interact with libusb from multiple threads? ===
 
 Please read libusb-1.0 API documentation here.
+https://libusb.sourceforge.io/api-1.0/libusb_caveats.html (first section)
 https://libusb.sourceforge.io/api-1.0/libusb_mtasync.html
+
+<B>Please take note all device discovery should be running in the same thread.</B>
 
 === What are the caveats of using libusb-1.0 API? ===
 
