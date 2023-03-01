@@ -286,6 +286,7 @@ https://libusb.sourceforge.io/api-1.0/libusb_io.html
 
 Please read libusb-1.0 API documentation here.
 https://libusb.sourceforge.io/api-1.0/libusb_caveats.html (first section)
+
 https://libusb.sourceforge.io/api-1.0/libusb_mtasync.html
 
 <B>Please take note all device discovery should be running in the same thread.</B>
