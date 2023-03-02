@@ -289,7 +289,7 @@ https://libusb.sourceforge.io/api-1.0/libusb_caveats.html (first section)
 
 https://libusb.sourceforge.io/api-1.0/libusb_mtasync.html
 
-<B>It is recommended that all device discovery should be running in the same thread. If the device discovery runs in several threads, the application should make sure that only one is running at a time through some synchronization mechanism. </B>
+<B>For non-hotplug platforms (like Windows), it is recommended that all device discovery should be running in the same thread. If the device discovery runs in several threads, the application should make sure that only one is running at a time through some synchronization mechanism, because device discovery may not be thread-safe within a single context for these platforms. </B> This is not an issue with hotplug capable platforms (Linux and macOS).
 
 === What are the caveats of using libusb-1.0 API? ===
 
