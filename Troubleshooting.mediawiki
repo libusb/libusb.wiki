@@ -22,6 +22,10 @@ TODO: talk about time spread and stuff: 4 people trying to test a "you just have
 == Additional stuff ==
 
 * if it's an issue with descriptors, don't just assume that libusb is the problem: try with usbview (Windows) or <tt>lsusb</tt> (UNIX)
+
+usbview download (now Microsoft also has the command line usbview2) from Microsoft Windows SDK.
+https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/usbview
+
 * a log goes a long way! <tt>libusb_debug() or LIBUSB_DEBUG=4 </tt> can do wonders.
 * a trace is even better. And yes, Windows (7) can also generate insightful traces
 * we have a '''generic''' test utility that can produce a log and will perform basic device access. You shouldn't come to us with "I can't access my device" but with "I can't access my device, and here is the log from <tt>xusb</tt>" at the very least, tell us the VID:PID of your device, its purpose, and whether it uses a custom firmware that you developed or a commercial one
