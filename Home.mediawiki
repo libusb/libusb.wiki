@@ -139,6 +139,7 @@ Once all feedback has been addressed and it is a change we want to include, we'l
 * [https://metacpan.org/pod/USB::LibUSB USB::LibUSB] &mdash; libusb for '''perl'''
 * [https://github.com/oasynnoum/phpmake_usb php-usb] &mdash; libusb for '''php'''
 * [https://github.com/brbx/libusb-d libusb-d] &mdash; libusb binding for '''D'''
+* [https://juliahub.com/ui/Packages/libusb_jll/jttZM] &mdash; libusb binding for '''Julia'''
 * [https://forge.ocamlcore.org/projects/ocaml-usb/ ocaml-usb] &mdash; libusb for '''OCaml'''
 * [https://github.com/littledan/Factor/tree/master/extra/libusb '''Factor''' libusb bindings]
 * [https://github.com/nimious/io-usb io-usb] &mdash; libusb for '''Nim'''
