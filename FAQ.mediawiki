@@ -271,6 +271,17 @@ However, VMs, especially VirtualBox, may have not very good implementation of th
 
 == Notes to develop application using libusb ==
 
+=== What USB class should I choose for my USB device (I am developing the firmware) if I want to use it with libusb? ===
+You should use custom class and the use Windows OS descriptor for USB devices so that Windows will automatically use WinUSB driver for your device.
+
+Please refer to the following web sites for more info.
+https://learn.microsoft.com/en-us/windows-hardware/drivers/usbcon/microsoft-defined-usb-descriptors
+https://github.com/pbatard/libwdi/wiki/WCID-Devices
+
+In this case you will also have no issues with Linux and macOS. 
+
+Please do not use device class like USB HID, Mass Storage or Audio where the OS will have default driver bound to them.
+
 === What are the differences between Synchronous and asynchronous device I/O? ===
 
 Please read libusb-1.0 API documentation here.
