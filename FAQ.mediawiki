@@ -30,7 +30,7 @@ In summary, there is no Windows kernel driver involved in the libusb project. It
 
 * libusb-1.0.dll --> WinUSB.dll --> WinUSB.sys (if libusbK.dll is not present)
 
-* libusb-1.0.dll --> libusbK.dll --> WinUSB.dll --> WinUSB.sys
+* libusb-1.0.dll --> libusbK.dll --> WinUSB.dll --> WinUSB.sys (before https://github.com/libusb/libusb/commit/9c28ad219b654011783a42ec888ca87dbda704a6, no longer true after the commit)
 
 2) libusbK.sys kernel from libusbK project, through libusbK.dll
 
