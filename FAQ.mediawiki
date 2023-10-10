@@ -156,6 +156,9 @@ Updates in Feb 2022: with the merging of pull request #911, support for detachin
 
 Please take note that command line apps cannot use provisioning profiles and therefore cannot hold this entitlement so you have to run as root. As for the GUI application, as of now APple support is saying that `com.apple.vm.device-access` entitlement is not the right entitlement. So basically there is no solution as of now. This means libusb (and libraries like libuvc which uses libusb) may not be the right library to use if you hit this issue (Issue #972 and Issue #1014).
 
+Specifically for UVC device, there is a way to override the default USB video class extension by creating a simple DriverKit extension to override the default driver-matching behavior for USB devices.
+https://developer.apple.com/documentation/coremediaio/overriding_the_default_usb_video_class_extension?language=objc
+
 === How to use libusb under Windows? ===
 
 Please refer to the following Wiki page:<br>
