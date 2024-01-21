@@ -40,7 +40,9 @@ In summary, there is no Windows kernel driver involved in the libusb project. It
 
 * libusb-1.0.dll --> libusbK.dll --> libusb0.sys
 
-4) Windows HID driver
+4) Windows USB HID driver
+<br>
+<B>Warning: use of the HID backend is highly discouraged. </B> libusb project recommends the user to switch to [https://github.com/libusb/hidapi hidapi].
 
 5) usbdk driver from usbdk project
 
@@ -205,6 +207,9 @@ For Linux, the xHCI driver may also not be as mature as the other host controlle
 For Mac OS X, xHCI support may not be so good in older versions like Mac OS X Mountain Lion. Whenever possible, please upgrade to later version of Mac OS X for better support.
 
 === Does libusb support USB HID devices? ===
+
+<B>Warning: use of the HID backend is highly discouraged. </B> libusb project recommends the user to switch to [https://github.com/libusb/hidapi hidapi].
+
 If your application will revolve around HID access, you are strongly encouraged to try to use the ​[https://github.com/libusb/hidapi HIDAPI library], which is also cross-platform. It uses native HID API under Windows and macOS. It use either hidraw or libusb as the backend under Linux.
 
 libusb was widely used to access USB HID device under Linux for historical reasons so there may be use cases to use libusb for HID device due to existing code base or for platforms without HIDAPI support. However, the level of support as well as the ease of access of HID devices, depends on the platform you will be running libusb on. 
