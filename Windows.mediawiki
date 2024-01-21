@@ -70,6 +70,8 @@ libusb_set_option(ctx, LIBUSB_OPTION_USE_USBDK);
 ```
 Note that if your device is using libusb-win32 driver (libusb0.sys), you will also need to install the libusbK DLL, as all libusb0.sys accesses are done through it. One way to install/update libusbK.dll is to install libusbk development kit (libusbK-x.x.x.x-setup.exe from [http://sourceforge.net/projects/libusbk/ Sourceforge site] and choose to update the system files during the installation. However the support of libusb-win32/libusb0.sys filter driver mode is not good, please use the device driver mode when you have to use libusb0.sys. The support of libusb0.sys in device driver mode is better from version 1.0.26 but there are still some issues. Use WinUSB driver or libusbK driver instead whenever possible. 
 
+<B>Warning: use of the HID backend is highly discouraged. </B> libusb project recommends the user to switch to [https://github.com/libusb/hidapi hidapi].
+
 === Development Considerations ===
 
 The handling of composite devices under Windows is done with multiple drivers, that are children of the <code>usbccgp.sys</code> driver (Composite Generic Parent), as this is the default for the OS. If needed, it is also possible to replace the composite parent driver to access the device. Zadig can be used for this purpose.
