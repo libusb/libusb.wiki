@@ -1,6 +1,6 @@
 == Foreword ==
 
-TODO: talk about time spread and stuff: 4 people trying to test a "you just have to do (some vague description)" is more of time waster than "here's a patch that you can use to test". The less time we need to spend trying to replicate your problem and get comprehensive data about it, the faster you will get help.
+4 people trying to test a "you just have to do (some vague description)" is more of time waster than "here's a patch that you can use to test". The less time we need to spend trying to replicate your problem and get comprehensive data about it, the faster you will get help.
 
 == Example of a good request for help ==
 
