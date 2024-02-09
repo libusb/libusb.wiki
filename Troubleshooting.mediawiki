@@ -25,6 +25,9 @@
 usbview download (now Microsoft also has the command line usbview2) from Microsoft Windows SDK.
 https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/usbview
 
+USB Device Tree Viewer can be uased as an alternatiev to usbview.
+https://www.uwe-sieber.de/usbtreeview_e.html
+
 * a log goes a long way! <tt>libusb_debug() or LIBUSB_DEBUG=4 </tt> can do wonders.
 * a trace is even better. And yes, Windows (7) can also generate insightful traces
 * we have a '''generic''' test utility that can produce a log and will perform basic device access. You shouldn't come to us with "I can't access my device" but with "I can't access my device, and here is the log from <tt>xusb</tt>" at the very least, tell us the VID:PID of your device, its purpose, and whether it uses a custom firmware that you developed or a commercial one
