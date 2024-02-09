@@ -20,13 +20,19 @@
 
 == Additional stuff ==
 
-* if it's an issue with descriptors, don't just assume that libusb is the problem: try with usbview (Windows) or <tt>lsusb</tt> (UNIX)
+* if it's an issue with descriptors, don't just assume that libusb is the problem: try with USBView (Windows) or <tt>lsusb</tt> (UNIX)
 
-usbview download (now Microsoft also has the command line usbview2) from Microsoft Windows SDK.
+USBView download (now Microsoft also has the command line usbview2) from Microsoft Windows SDK.
+
 https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/usbview
 
 USB Device Tree Viewer can be uased as an alternatiev to usbview.
+
 https://www.uwe-sieber.de/usbtreeview_e.html
+
+lsusb (usbutils) is a common utility under Linux.
+
+https://github.com/gregkh/usbutils
 
 * a log goes a long way! <tt>libusb_debug() or LIBUSB_DEBUG=4 </tt> can do wonders.
 * a trace is even better. And yes, Windows (7) can also generate insightful traces
