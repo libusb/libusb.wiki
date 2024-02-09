@@ -1,5 +1,3 @@
-'''NOTE: THIS PAGE IS WORK IN PROGRESS'''
-
 == Foreword ==
 
 TODO: talk about time spread and stuff: 4 people trying to test a "you just have to do (some vague description)" is more of time waster than "here's a patch that you can use to test". The less time we need to spend trying to replicate your problem and get comprehensive data about it, the faster you will get help.
@@ -7,8 +5,9 @@ TODO: talk about time spread and stuff: 4 people trying to test a "you just have
 == Example of a good request for help ==
 
 * Make sure you subscribe to libusb-devel and mail the list rather than the developers
-* Check the API for return values
-* Always tell us the OS and OS version you use
+* Check out libusb Wiki, especially the FAQ page. 
+* Check out libusb documentation, for example, check out the API for return values
+* Always tell us the OS and OS version you use and libusb version you use. You should use the latest release version or latest git.
 * Always tell us the device you use, an if it's not obvious, give us a description of what you want to do with it. To try to replicate the issue, we may have to find a similar device
 * Always tell us if you use a custom firmware
 * Try with a different device, and 
