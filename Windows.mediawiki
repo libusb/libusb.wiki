@@ -72,6 +72,8 @@ Note that if your device is using libusb-win32 driver (libusb0.sys), you will al
 
 <B>Warning: use of the HID backend is highly discouraged. </B> libusb project recommends the user to switch to [https://github.com/libusb/hidapi hidapi].
 
+<B> Warning: use of usbdk is also discouraged as it seems to have some stability issue. </B> Please use WinUSB driver instead.
+
 === Development Considerations ===
 
 The handling of composite devices under Windows is done with multiple drivers, that are children of the <code>usbccgp.sys</code> driver (Composite Generic Parent), as this is the default for the OS. If needed, it is also possible to replace the composite parent driver to access the device. Zadig can be used for this purpose.
