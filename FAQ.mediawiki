@@ -26,7 +26,7 @@ libusb Windows also supports device using generic HID driver or usbdk driver.
 
 In summary, there is no Windows kernel driver involved in the libusb project. It is purely a user space library. It supports multiple kernel drivers.
 
-1) WinUSB.sys kernel driver from Microsoft, through WinUSB.dll from Microsoft (if libusbK.dll is not present), or through libusbK.dll from libusbK project if libusbK.dll is present.
+1) WinUSB.sys kernel driver from Microsoft, through WinUSB.dll from Microsoft
 
 * libusb-1.0.dll --> WinUSB.dll --> WinUSB.sys (if libusbK.dll is not present, or after commit https://github.com/libusb/libusb/commit/9c28ad219b654011783a42ec888ca87dbda704a even if libusbK.dll is present)
 
@@ -46,11 +46,11 @@ In summary, there is no Windows kernel driver involved in the libusb project. It
 
 5) usbdk driver from usbdk project
 
-In terms of support, WinUSB is first class supported driver for libusb project, followed by libusbK.sys, then libusb0.sys. usbdk/HID/libusb0.sys are also supported but they may have more issues compared to the other three. For HID devices, HIDAPI is preferred solution compared to libusb.
+In terms of support, WinUSB is first class supported driver for libusb project, followed by libusbK.sys, then libusb0.sys. usbdk/HID/libusb0.sys are also supported but they may have more issues compared to the other three.
 
 == What about usbdk? ==
 
-[https://github.com/daynix/UsbDk usbdk] is another open-source generic USB driver. usbdk is a new backend added in libusb-1.0.21 release. The major benefit is that you can keep the existing driver. It supports isochronous transfer as well. The support is less mature than the WinUSB/libusbK.sys/libusb0.sys.
+[https://github.com/daynix/UsbDk usbdk] is another open-source generic USB driver. usbdk is a new backend added in libusb-1.0.21 release. The major benefit is that you can keep the existing driver. It supports isochronous transfer as well. The support is less mature than the WinUSB/libusbK.sys/libusb0.sys. In a word, usbdk is not preferred.
 
 == Licensing ==
 
@@ -172,9 +172,7 @@ Basically you will need to install a supported driver.
 * If your device uses WinUSB driver, no extra driver is needed since it is supported natively.
 * If your device uses libusbK driver, you should be set as well (libusbK.dll should have been installed).
 * If your device uses libusb-win32 (libusb0.sys) device driver, please try it to see if it works well. If not, try to switch to libusbK driver.
-* If your device uses libusb-win32 filter driver, please switch to device driver mode. If you really need to use a filter driver, please uninstall the libusb-win32 filter driver and try usbdk instead.
-* If your device uses other driver, and you do want to keep using the existing driver, then try usbdk.
-* If your device uses other driver and you are okay with switching drivers, then switch to WinUSB (preferred) or libusbK driver.
+* If your device uses libusb-win32 filter driver, please switch to device driver mode.
 
 === Can libusb be used on the USB device side, e.g. Linux Gadget Device? ===
 
