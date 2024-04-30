@@ -50,7 +50,7 @@ In terms of support, WinUSB is first class supported driver for libusb project, 
 
 == What about usbdk? ==
 
-[https://github.com/daynix/UsbDk usbdk] is another open-source generic USB driver. usbdk is a new backend added in libusb-1.0.21 release. The major benefit is that you can keep the existing driver. It supports isochronous transfer as well. The support is less mature than the WinUSB/libusbK.sys/libusb0.sys. In a word, usbdk is not preferred.
+[https://github.com/daynix/UsbDk usbdk] is another open-source generic USB driver. usbdk is a new backend added in libusb-1.0.21 release. The major benefit is that you can keep the existing driver. It supports isochronous transfer as well. The support is less mature than the WinUSB/libusbK.sys/libusb0.sys. usbdk is known to have some staibilty issues. Therfore the use of usbdk is discouraged.
 
 == Licensing ==
 
