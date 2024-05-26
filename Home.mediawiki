@@ -20,7 +20,7 @@ Take note [https://sourceforge.net/p/libusb-win32/wiki/Home/ libusb-win32] is a 
 
 = Downloads =
 
-libusb releases can be accessed from the [http://sourceforge.net/projects/libusb/files/releases releases] directory. Since release 1.0.25 the release files have been signed by Tormod Volden and can be verified with the public key C68187379B23DE9EFC46651E2C80FF56C6830A0E.
+libusb releases can be accessed from the [http://sourceforge.net/projects/libusb/files/releases releases] directory. Since release 1.0.25 the release files have been signed by Tormod Volden and can be verified with the OpenPGP public key C68187379B23DE9EFC46651E2C80FF56C6830A0E.
 
 = Documentation =
 
