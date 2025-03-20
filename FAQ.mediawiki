@@ -121,6 +121,10 @@ The standard solution is to use udev rules. Here are some links to udev related 
 * [http://www.reactivated.net/udevrules.php Writing udev rules]
 * [http://vger.kernel.org/vger-lists.html#linux-hotplug Proper place to ask questions about udev rules]
 
+=== libusb_init return -99 (LIBUSB_ERROR_OTHER), how to troubleshoot this one? ===
+
+For Linux (including Android), make sure usbfs is supported. For example, WSL (Windows Subsystem for Linux) Version 1 does not support USB.  WSL Version 2 needs [https://learn.microsoft.com/en-us/windows/wsl/connect-usb extra steps] to add USB support. QuebeOS requires a USB device to be attached first before USB Support is available.
+
 === How can I run libusb applications under Mac OS X if there is already a kernel extension installed for the device and claim exclusive access? ===
 
 If there is no existing kernel extension installed for the device, libusb will run out of the box, you do not even need to have root privilege and there is no need to set up udev rules like Linux. However, if there is an existing kernel extension installed for the device, then it is more troublesome. There are ways to  get libusb working and they all require some interventions as root.
