@@ -98,8 +98,8 @@ To create projects relying on '''libusb''', please refer to the samples in the <
 
 == Contributing ==
 
-Please submit a pull request (PR) at [https://github.com/libusb/libusb/pulls]. If you don't have any ready code yet, but want to suggest a new feature, you can file an issue at [https://github.com/libusb/libusb/issues].
-
+Please submit a pull request (PR) at [https://github.com/libusb/libusb/pulls]. If you don't have any ready code yet, but want to suggest a new feature, you can file an issue at [https://github.com/libusb/libusb/issues]. Please see the HACKING document for more instructions on commits and pull requests.
+ 
 Once all feedback has been addressed and it is a change we want to include, we'll add your commit to libusb. Note that the pull request status will show up as “Closed” instead of “Merged” because of the way we merge contributions. Don't worry: you will still get author credit in the actual merged commit.
 
 <B>Please take note libusb project refuses any AI-generated contents, due to the dubious copyright situation.</B>
