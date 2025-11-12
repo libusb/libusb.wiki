@@ -91,7 +91,7 @@ Yes, you can use many devices to test libusb (ref: https://github.com/libusb/lib
 * Arm Cortex M MCU based development board like ST STM32 (eg: Bluepill and Blackpill, Discovery or Nucleo boards), Microchip SAM MCU, Raspberry Pi Pico, etc
 * Other USB MCU like Microhip PIC or AVR, TI MSP 430, etc
 * Linux USB Gadget devices (eg: using Raspberry Pi Zero or Raspberry Pi 4B/400)
-* libusb-1.0.26 has the umockdev based testing under Linux
+* libusb allows umockdev based testing under Linux
 
 Other than vendor provided USB stacks (sometimes with proprietary licenses), there are also Opensource MCU USB stacks.
 * tinyusb - https://github.com/hathach/tinyusb
@@ -158,7 +158,7 @@ Take note the location may be different in different macOS version.
 
 For macOS Catalina(10.15) and later, Apple FTDI driver is now a Driverkit extension named com.apple.DriverKit-AppleUSBFTDI. (Note: it seems to work with libusb out of the box under Mac Mini M1 Big Sur even though the driver and the serial port are present).
 
-Updates in Feb 2022: with the merging of pull request #911, support for detaching kernel drivers with authorization has been added. This has been included in the upcoming 1.0.25 release. Take note the underlying macOS capture APIs only work on the whole device and not on individual interfaces. So this will force all the kernel extensions (drivers) bound to all the interfaces of a USB Composite devices to be released (Issue #920). You will need to get the entitlement from Apple Developer support, create a provisioning profile with that entitlement, and build your app with that profile. 
+Since version 1.0.25 libusb supports detaching kernel drivers with authorization (PR #911). Take note the underlying macOS capture APIs only work on the whole device and not on individual interfaces. So this will force all the kernel extensions (drivers) bound to all the interfaces of a USB Composite devices to be released (Issue #920). You will need to get the entitlement from Apple Developer support, create a provisioning profile with that entitlement, and build your app with that profile. 
 
 <B> IMPORTANT Note:</B> Please take note that command line apps cannot use provisioning profiles and therefore cannot hold this entitlement so you have to run as root. As for the GUI application, as of now Apple support is saying that `com.apple.vm.device-access` entitlement is not the right entitlement. So basically there is no solution as of now. This means libusb (and libraries like libuvc which uses libusb) may not be the right library to use if you hit this issue (Issue #972 and Issue #1014).
 
@@ -240,7 +240,7 @@ Windows RT is locked by Microsoft, which means that users cannot install the app
 === Does libusb support Apple iOS device? ===
 
 No.
-=== Does libusb support Apple Sillicon based Mac ===
+=== Does libusb support Apple Silicon based Mac ===
 
 Yes.<br>
 
@@ -265,7 +265,7 @@ Yes.<br>
 Please refer to the Windows CE related information in the following file.<br>
 [https://github.com/libusb/libusb/blob/master/INSTALL_WIN.txt]
 
-Note: Windows CE support has been removed in 1.0.24.
+Note: Windows CE support was removed in libusb 1.0.24.
 
 === Does libusb support Android? ===
 
