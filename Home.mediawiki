@@ -13,7 +13,7 @@ Take note [https://sourceforge.net/p/libusb-win32/wiki/Home/ libusb-win32] is a 
 
 == Features ==
 
-* Supports all the major platforms: Linux, OS X, Windows, OpenBSD/NetBSD, Solaris and Haiku
+* Supports all the major platforms: Linux, macOS, Windows, OpenBSD/NetBSD, Solaris and Haiku
 * Supports all versions of USB, from 1.0 to 3.1
 * Unified modern API, that provides both synchronous and asynchronous access
 * User-mode: no need for kernel access
@@ -24,7 +24,7 @@ libusb releases can be accessed from the [https://sourceforge.net/projects/libus
 
 = Documentation =
 
-* The libusb-1.0 API Reference can be accessed [http://libusb.sourceforge.net/api-1.0/ HERE]
+* The libusb-1.0 API Reference can be accessed [https://libusb.sourceforge.io/api-1.0// HERE]
 * A [[FAQ|FAQ]] is also available.
 
 = Support =
@@ -45,10 +45,10 @@ You are also encouraged to check the [https://github.com/libusb/libusb/wiki/_pag
 
 * macOS / Mac OS X &#91;'''status''': Stable&#93;
 ** Any modern version of macOS (PowerPC or x86 either in 32 and 64 bits or Apple Silicon)
-** Note: for USB 3.0 port,please use Mac OS X Mountain Lion 10.8.2 or later.
+** Note: for USB 3.0 port, please use Mac OS X Mountain Lion 10.8.2 or later.
 ** Note: the device should not be bound to a kernel driver.
 * [[Windows]] &#91;'''status''': Stable&#93;
-** [http://mingw-w64.sourceforge.net/ MinGW-w64] 32bit/64bit GCC under Windows. [https://www.msys2.org/ MSYS2] is a good MinGW-w64 distribution for Windows.
+** [https://www.mingw-w64.org/ MinGW-w64] 32bit/64bit GCC under Windows. [https://www.msys2.org/ MSYS2] is a good MinGW-w64 distribution for Windows.
 ** Microsoft Visual C++ (Visual Studio).
 ** [http://www.microsoft.com/downloads/details.aspx?displaylang=en&FamilyID=36a2630f-5d56-43b5-b996-7633f2ec14ff Windows DDK build environment (dropped in 1.0.24)]
 ** Device driver support: WinUSB, HID, libusb-win32 (libusb0.sys, not recommended), libusbK, usbdk.
@@ -86,7 +86,7 @@ cd libusb
 </pre>
 
 <pre>
-# for further updates, once the clone has been done
+# for further updates, once the clone has been done:
 git pull                                                           
 </pre>
 
@@ -106,20 +106,20 @@ Once all feedback has been addressed and it is a change we want to include, we'l
 
 = Open Source projects using libusb =
 
-* [http://openocd.sourceforge.net/ OpenOCD] and other [http://www.intra2net.com/en/developer/libftdi/ libFTDI] based projects
-* [http://urjtag.org/ UrJTAG] - Universal JTAG Library
-* [http://www.cups.org/ CUPS] - An Open Source printing system
+* [https://openocd.sourceforge.net/ OpenOCD] and other [http://www.intra2net.com/en/developer/libftdi/ libFTDI] based projects
+* [https://urjtag.org/ UrJTAG] - Universal JTAG Library
+* [https://www.cups.org/ CUPS] - An Open Source printing system
 * [http://www.sane-project.org/ SANE] - Scanner Access Now Easy
 * [https://github.com/gregkh/usbutils usbutils] - USB utilities for Linux
 * [http://sigrok.org sigrok] - A signal analysis software suite for a very large range of devices
 * [http://openkinect.org/ OpenKinect] - Library and appplications for the Microsoft Xbox Kinect device
 * [https://github.com/OpenNI/OpenNI OpenNI] - An Open Source SDK for 3D sensing 
 * [https://github.com/bluekitchen/btstack BTstack] - A Portable User-Space Bluetooth Stack
-* [http://www.freedesktop.org/wiki/Software/fprint/ fprint] - A fingerprint scanning application and library
+* [https://www.freedesktop.org/wiki/Software/fprint/ fprint] - A fingerprint scanning application and library
 * [https://sourceforge.net/projects/libdc1394/ IIDC Camera Control Library libdc1394] - Capture and control API for IIDC compliant cameras
 * [https://github.com/libimobiledevice/libusbmuxd libusbmuxd] - A client library to handle usbmux protocol connections with iOS devices
 * [https://github.com/ktossell/libuvc libuvc] - Library for webcams and other USB Video Class devices
-* [http://dfu-util.sourceforge.net/ dfu-util] - Device Firmware Upgrade Utilities
+* [https://dfu-util.sourceforge.net/ dfu-util] - Device Firmware Upgrade Utilities
 * [https://dolphin-emu.org/ Dolphin Emulator] - Emulator for Nintendo video game consoles: GameCube and Wii
 * [https://github.com/analogdevicesinc/libiio libIIO] - a library that provides generic access to Linux IIO devices.
 * '''And many more!...'''
@@ -127,13 +127,13 @@ Once all feedback has been addressed and it is a change we want to include, we'l
 = Language Bindings =
 
 * [http://usb4java.org/ usb4java] &mdash; libusb for '''Java'''
-* [http://libusb-java.ch/ LibusbJava] &mdash; Another libusb binding for '''Java'''
+* [https://libusb-java.ch/ LibusbJava] &mdash; Another libusb binding for '''Java'''
 * [https://github.com/LibUsbDotNet/LibUsbDotNet LibUsbDotNet] &mdash; libusb for '''C#''', '''.NET''' and '''Mono'''
 * [https://github.com/zarthcode/Libusbpp Libusbpp] &mdash; libusb for '''C++'''
 * [https://github.com/pyusb/pyusb PyUSB] &mdash; libusb for '''Python'''
-* [http://github.com/vpelletier/python-libusb1 python-libusb1] &mdash; Another '''Python''' ctype-based wrapper
+* [https://github.com/vpelletier/python-libusb1 python-libusb1] &mdash; Another '''Python''' ctype-based wrapper
 * [https://github.com/dcuddeback/libusb-sys libusb-sys], [https://github.com/dcuddeback/libusb-rs libusb-rs] and [https://github.com/a1ien/rusb rusb] &mdash; libusb for '''Rust'''
-* [http://github.com/larskanis/libusb libusb for '''Ruby''']
+* [https://github.com/larskanis/libusb libusb for '''Ruby''']
 * '''Haskell''' [http://hackage.haskell.org/cgi-bin/hackage-scripts/package/bindings-libusb low level] and [http://hackage.haskell.org/cgi-bin/hackage-scripts/package/usb-0.1 high level] bindings
 * [https://github.com/google/gousb.git gousb] &mdash; libusb for '''Go'''
 * [https://github.com/stetre/moonusb moonusb] &mdash; libusb for '''Lua'''
