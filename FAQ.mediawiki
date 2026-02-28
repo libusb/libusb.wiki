@@ -125,9 +125,9 @@ The standard solution is to use udev rules. Here are some links to udev related 
 
 For Linux (including Android), make sure usbfs is supported. For example, WSL (Windows Subsystem for Linux) Version 1 does not support USB.  WSL Version 2 needs [https://learn.microsoft.com/en-us/windows/wsl/connect-usb extra steps] to add USB support. QuebeOS requires a USB device to be attached first before USB Support is available.
 
-=== How can I run libusb applications under Mac OS X if there is already a kernel extension installed for the device and claim exclusive access? ===
+=== How can I run libusb applications under macOS if there is already a kernel extension installed for the device and claim exclusive access? ===
 
-If there is no existing kernel extension installed for the device, libusb will run out of the box, you do not even need to have root privilege and there is no need to set up udev rules like Linux. However, if there is an existing kernel extension installed for the device, then it is more troublesome. 
+If there is no existing kernel extension installed for the device, libusb will run out of the box, you do not even need to have root privilege and there is no need to set up udev rules like Linux. However, if there is an existing kernel extension (driver) installed for the device, then it is more troublesome. 
 
 Since version 1.0.25 libusb supports detaching kernel drivers with authorization (PR #911). Take note the underlying macOS capture APIs only work on the whole device and not on individual interfaces. So this will force all the kernel extensions (drivers) bound to all the interfaces of a USB Composite devices to be released (Issue #920). You will need to get the entitlement from Apple Developer support, create a provisioning profile with that entitlement, and build your app with that profile. 
 
