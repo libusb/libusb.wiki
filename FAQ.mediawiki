@@ -177,12 +177,6 @@ If you encounter such an issue, you should report it to the libusb mailing-list.
 
 But please take note of the OS support of USB 3.x/USB4.
 
-For instance, USB 3.0 support for Windows 7 and earlier is very much dependent on individual drivers, which are provided by the USB controller manufacturer, and not Microsoft. Some of these have been known to have bugs. Only Windows 8/8.1/10 and later have an official USB 3.0 stack that originates from Microsoft.
-
-For Linux, the xHCI driver may also not be as mature as the other host controller driver if you use older kernel versions. Please try to upgrade to later version of the kernel whenever possible to have better support.
-
-For Mac OS X, xHCI support may not be so good in older versions like Mac OS X Mountain Lion. Whenever possible, please upgrade to later version of Mac OS X for better support.
-
 === Does libusb support USB HID devices? ===
 
 <B>Warning: use of the HID backend is highly discouraged. </B> libusb project recommends the user to switch to [https://github.com/libusb/hidapi hidapi].
@@ -193,7 +187,7 @@ libusb was widely used to access USB HID device under Linux for historical reaso
 
 On Linux, you must detach the kernel HID driver for libusb to communicate with the device, but the libusb API can do this for you. If you have a relevant udev rule, you should also be able to perform that operation without requiring root privileges. Still HIDAPI is recommended for new development.
 
-On old version of macOS, you could install a codeless kext kernel driver extension (obsolete under newer version of macOS) and then reboot, before you will be able communicate with the device. This has become impossible with newer version of macOS (even with the newer DriverKit extensions as Apple will not allow it). <B> So please do not use libusb with HID device under macOS as it will not work </B>. HIDAPI should be the library of choices if you need Mac OS X support.
+On old version of macOS, you could install a codeless kext kernel driver extension (obsolete under newer version of macOS) and then reboot, before you will be able communicate with the device. This has become impossible with newer version of macOS (even with the newer DriverKit extensions as Apple will not allow it). <B> So please do not use libusb with HID device under macOS as it will not work </B>. HIDAPI should be the library of choices if you need macOS support.
 
 On Windows, the native Windows HID driver is supported by libusb, but there are quite some limitations, such as not being able to access HID mice and keyboards since they are system reserved, as well as getting a direct read of HID report descriptors.
 
