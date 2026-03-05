@@ -203,6 +203,8 @@ In general, you may find HIDAPI a better library for HID device.
 No.<br/>
 Windows RT is locked by Microsoft, which means that users cannot install the applications or library of their choice. As such, libusb has no plans to support Windows RT.
 
+Take note libusb will work under Windows 10/11 on ARM.
+
 === Does libusb support Apple iOS device? ===
 
 No.
