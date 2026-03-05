@@ -10,10 +10,12 @@ Please also look at Pullrequest [#1164](https://github.com/libusb/libusb/pull/11
 
 # Alternative ways
 https://github.com/green-green-avk/libusb-1.0.23-android-helper-service-patch (used by AnotherTerm, with libusb-1.0.23 or 1.0.26 patch)
+
 https://github.com/green-green-avk/LibUsbManager
 
 # Termux Android
 Please check here to see if it works for you or not.
 
 https://wiki.termux.com/wiki/Termux-usb
+
 https://github.com/normanr/termux-libusb-bridge
