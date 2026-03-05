@@ -93,7 +93,7 @@ Yes, you can use many devices to test libusb (ref: https://github.com/libusb/lib
 * Linux USB Gadget devices (eg: using Raspberry Pi Zero or Raspberry Pi 4B/400)
 * libusb allows umockdev based testing under Linux
 
-Other than vendor provided USB stacks (sometimes with proprietary licenses), there are also Opensource MCU USB stacks.
+Other than vendor provided USB stacks (often with proprietary licenses), there are also Opensource MCU USB stacks.
 * tinyusb - https://github.com/hathach/tinyusb
 * cherryusb - https://github.com/sakumisu/CherryUSB
 * lufa - https://github.com/abcminiuser/lufa
@@ -101,7 +101,8 @@ Other than vendor provided USB stacks (sometimes with proprietary licenses), the
 * libopencm3 for ARM Cortex-M3 - http://libopencm3.org/
 * libusb_stm32 - https://github.com/dmitrystu/libusb_stm32.git
 * PIC16/18 USB stack - https://github.com/johnnydrazzi/USB-Stack
-* fx2lib for EZUSB FX2LP - https://github.com/djmuhlestein/fx2lib
+* fx2lib for EZUSB-FX2LP - https://github.com/djmuhlestein/fx2lib
+* libfx2 for EZ-USB FX2LP https://github.com/GlasgowEmbedded/libfx2
 
 == Running libusb ==
 
