@@ -68,7 +68,7 @@ You are also encouraged to check the [https://github.com/libusb/libusb/wiki/_pag
 
 Note: <B>FreeBSD</B> 8 and above include a FreeBSD-specific reimplementation of the libusb API, so your applications will probably work there too. The source code for this library can be found [https://github.com/freebsd/freebsd-src/tree/main/lib/libusb here].
 
-IBM has a partial port of libusb for <B>AIX</B> as well. Please refer to the IBM website [https://www.ibm.com/docs/en/aix/7.3.0?topic=subsystem-usblibdd-passthru-driver here]. IBM provided the SRPM file of libusb 1.0.17 [https://public.dhe.ibm.com/aix/freeSoftware/aixtoolbox/SRPMS/libusb/ here].
+IBM has a partial port of libusb for <B>AIX</B> as well. Please refer to the IBM website [https://www.ibm.com/docs/en/aix/7.3.0?topic=subsystem-usblibdd-passthru-driver here]. IBM provided the SRPM file of libusb 1.0.19 [https://public.dhe.ibm.com/aix/freeSoftware/aixtoolbox/SRPMS/libusb/ here].
 
 There is a port for <B>OS/2</B> [https://github.com/bitwiseworks/libusb1-os2 here].
 
