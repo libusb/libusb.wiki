@@ -74,6 +74,8 @@ There is a port for <B>OS/2</B> [https://github.com/bitwiseworks/libusb1-os2 her
 
 If you are interested in porting to other platforms, the [https://github.com/libusb/libusb/blob/master/PORTING PORTING] file tells you where to start. We are more than happy to help out here, please write to the mailing list with your questions and feedback.
 
+You can checkout repology for a good inventory of [https://repology.org/project/libusb/versions libusb version used in various platforms].
+
 == Accessing the Source ==
 
 The latest development tree is always available from [http://git-scm.com/ git].
