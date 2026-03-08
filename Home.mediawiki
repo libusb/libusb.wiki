@@ -14,7 +14,7 @@ Take note [https://sourceforge.net/p/libusb-win32/wiki/Home/ libusb-win32] is a 
 == Features ==
 
 * Supports all the major platforms: Linux, macOS, Windows, OpenBSD/NetBSD, Solaris and Haiku
-* Supports all versions of USB, from 1.0 to 3.1
+* Supports all versions of USB, from 1.0 to 3.2 (or 4.0)
 * Unified modern API, that provides both synchronous and asynchronous access
 * User-mode: no need for kernel access
 
