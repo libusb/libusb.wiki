@@ -128,7 +128,7 @@ Once all feedback has been addressed and it is a change we want to include, we'l
 
 = Language Bindings =
 
-* [http://usb4java.org/ usb4java] &mdash; libusb for '''Java'''
+* [https://github.com/usb4java usb4java] &mdash; libusb for '''Java'''
 * [https://libusb-java.ch/ LibusbJava] &mdash; Another libusb binding for '''Java'''
 * [https://github.com/LibUsbDotNet/LibUsbDotNet LibUsbDotNet] &mdash; libusb for '''C#''', '''.NET''' and '''Mono'''
 * [https://github.com/zarthcode/Libusbpp Libusbpp] &mdash; libusb for '''C++'''
