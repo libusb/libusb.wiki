@@ -108,13 +108,15 @@ Once all feedback has been addressed and it is a change we want to include, we'l
 
 = Open Source projects using libusb =
 
-* [https://openocd.sourceforge.net/ OpenOCD] and other [http://www.intra2net.com/en/developer/libftdi/ libFTDI] based projects
-* [https://urjtag.org/ UrJTAG] - Universal JTAG Library
+* [https://openocd.sourceforge.net/ OpenOCD], based on libusb, hidapi and libftdi
+* [https://github.com/avrdudes/avrdude avrdude], based on libusb, libusb-compat-0.1, hidapi and libftdi
+* [http://www.intra2net.com/en/developer/libftdi/ libFTDI]
+* [https://urjtag.sourceforge.io/ UrJTAG] - Universal JTAG Library
 * [https://www.cups.org/ CUPS] - An Open Source printing system
 * [http://www.sane-project.org/ SANE] - Scanner Access Now Easy
 * [https://github.com/gregkh/usbutils usbutils] - USB utilities for Linux
-* [http://sigrok.org sigrok] - A signal analysis software suite for a very large range of devices
-* [http://openkinect.org/ OpenKinect] - Library and appplications for the Microsoft Xbox Kinect device
+* [https://github.com/sigrokproject sigrok] - A signal analysis software suite for a very large range of devices
+* [https://github.com/openkinect OpenKinect] - Library and appplications for the Microsoft Xbox Kinect device
 * [https://github.com/OpenNI/OpenNI OpenNI] - An Open Source SDK for 3D sensing 
 * [https://github.com/bluekitchen/btstack BTstack] - A Portable User-Space Bluetooth Stack
 * [https://www.freedesktop.org/wiki/Software/fprint/ fprint] - A fingerprint scanning application and library
