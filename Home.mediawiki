@@ -110,7 +110,7 @@ Once all feedback has been addressed and it is a change we want to include, we'l
 
 * [https://openocd.sourceforge.net/ OpenOCD], based on libusb, hidapi and libftdi
 * [https://github.com/avrdudes/avrdude avrdude], based on libusb, libusb-compat-0.1, hidapi and libftdi
-* [http://www.intra2net.com/en/developer/libftdi/ libFTDI]
+* [http://www.intra2net.com/en/developer/libftdi/ libFTDI] FTDI USB driver with bitbang mode
 * [https://urjtag.sourceforge.io/ UrJTAG] - Universal JTAG Library
 * [https://www.cups.org/ CUPS] - An Open Source printing system
 * [http://www.sane-project.org/ SANE] - Scanner Access Now Easy
